@@ -1,0 +1,11 @@
+job_role,required_skills
+Data Analyst,"Python,SQL,Excel,Power BI,Tableau,Statistics,Pandas,Data Analysis,Data Visualization"
+Data Scientist,"Python,SQL,Statistics,Pandas,NumPy,Scikit-learn,Machine Learning,Data Analysis,Data Visualization"
+Business Analyst,"Excel,SQL,Power BI,Tableau,Communication,Problem Solving,Data Analysis"
+Power BI Developer,"Power BI,DAX,SQL,Excel,Data Visualization,Data Analysis"
+Data Visualization Analyst,"Power BI,Tableau,Excel,Python,Data Visualization,SQL"
+Machine Learning Engineer,"Python,NumPy,Pandas,Scikit-learn,Machine Learning,Deep Learning,SQL,Git"
+AI Engineer,"Python,Machine Learning,Deep Learning,Artificial Intelligence,SQL,Git"
+Python Developer,"Python,SQL,Git,Problem Solving"
+Web Developer,"HTML,CSS,JavaScript,React,Git"
+Cloud Data Engineer,"Python,SQL,AWS,Azure,Git,Data Analysis"
